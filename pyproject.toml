@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "toto-kit"
+version = "0.1.0"
+description = "Plano antes que código: especificación, plan, tareas y verificación para trabajar con agentes de IA."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Jonathan Toto Temich" }]
+keywords = ["agentes", "ia", "especificacion", "planificacion", "codex", "gemini"]
+
+[project.scripts]
+totokit = "totokit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
